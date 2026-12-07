@@ -2,6 +2,7 @@
 
 
 ### News
+- **[2026/12/07]** ✨✨✨ Our work ["SimForcing: Distilling Simulation Motion Priors into Real-Domain Robot World Models"](https://arxiv.org/abs/2610.06598) ranks 25% of all 1w+ papers of 2026 Robot Learning on https://jiafei1224.github.io/top10robotlearning2026.github.io/#all.
 - **[2026/10/05]** 👋👋👋 We released and open-sourced our new work ["SimForcing: Distilling Simulation Motion Priors into Real-Domain Robot World Models"](https://arxiv.org/abs/2610.06598), **a novel motion distillation framework for robot world models**. Feel free to [check](https://github.com/Wang-Xiaodong1899/SimForcing).
 - **[2026/06/28]** 👋👋👋 We released and open-sourced our new work, extending video reasoning from text-based reasoning to **reasoning over explicit multimodal elements**, "[Incentivizing Versatile Video Reasoning in MLLMs via Data-Efficient Reinforcement Learning](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Incentivizing_Versatile_Video_Reasoning_in_MLLMs_via_Data-Efficient_Reinforcement_Learning_CVPR_2026_paper.html)" at CVPR 2026. Feel free to [check](https://github.com/Wang-Xiaodong1899/VideoReasoner).
 
